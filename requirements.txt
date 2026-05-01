@@ -1,0 +1,12 @@
+yfinance
+pandas
+numpy
+pandas-ta
+scikit-learn
+xgboost
+shap
+plotly
+dash
+matplotlib
+seaborn
+jupyter
